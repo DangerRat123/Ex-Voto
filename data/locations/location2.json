@@ -19,13 +19,13 @@
       "choices": [
         {
           "side": "left",
-          "text": "The minuete you entered you were confronted by a choice of left or right. You had a feeling this would be the simplest choice of the journey. You chose left.",
+          "text": "The minute you entered you were confronted by a choice of left or right. You had a feeling this would be the simplest choice of your journey. You chose left.",
           "label": "Continue this way",
           "next": "3"
         },
         {
           "side": "right",
-          "text": "The minuete you entered you were confronted by a choice of left or right. You had a feeling this would be the simplest choice of the journey. You chose right.",
+          "text": "The minute you entered you were confronted by a choice of left or right. You had a feeling this would be the simplest choice of your journey. You chose right.",
           "label": "Continue this way",
           "next": "17"
         }
@@ -35,7 +35,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/03.png",
       "gif": null,
-      "text": "This turn led to another so you continued, but before this you noticed the breeze stop and nothing but faint creaking was all you heared.",
+      "text": "This turn led to another and you continued on. Before your next step you noticed the breeze stop and nothing but a faint creaking was in the air.",
       "continueLabel": "Continue",
       "next": "4"
     },
@@ -43,7 +43,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/04.png",
       "gif": null,
-      "text": "As you turned the abandonment of this place became more and more obvious. Off-center containers, broken lights and the smell of rust in the air.",
+      "text": "As you turned the corner the abandonment of this place became more and more obvious. Collapsed containers, broken lights and the smell of rust in the air filled your mind",
       "continueLabel": "Continue",
       "next": "5"
     },
@@ -51,7 +51,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/05.png",
       "gif": null,
-      "text": "You reached another bend and as you did you saw containers toppled over. A wave of caution hit you and every creak was a sign of a possible further collapse.",
+      "text": "You reached another bend and as you did you saw containers toppled over. A wave of caution hit you and every creak was a sign of a possible collapse. You slowed down and hesitently ventured forward.",
       "continueLabel": "Continue",
       "next": "6"
     },
@@ -62,7 +62,7 @@
       "choices": [
         {
           "side": "left",
-          "text": "Then you decided between the dark, narrow and toppled path to the left or the seemingly stable path forward. You chose risk and took the left.",
+          "text": "Then you decided between the dark, narrow and toppled path to the left or the seemingly stable path forward. You wanted risk and took the left.",
           "label": "Continue this way",
           "next": "7"
         },
@@ -121,7 +121,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/11.png",
       "gif": null,
-      "text": "With your mind stuck on the crane you reached another ladder which took you up yet another level of containers. As you climbed all fear from the crane dissapeared and you began to feel like you almost reached your goal.",
+      "text": "With your mind stuck on the crane you reached another ladder which took you up yet another level. As you climbed all fear from the crane dissapeared and you began to feel like you had almost reached your goal.",
       "continueLabel": "Continue",
       "next": "12"
     },
@@ -129,7 +129,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/12.png",
       "gif": null,
-      "text": "You reached the top and realise this was mearly a small hurdle in the path and jumping down wos going to be easy. Before you jumped you noticed the only open container you'd seen and felt that this is where you must go.",
+      "text": "You reached the top and realise this was mearly a small hurdle in the path and jumping down was going to be simple. Before you jumped you noticed the only open container you'd seen and felt that this is where you must go.",
       "continueLabel": "Continue",
       "next": "13"
     },
@@ -137,7 +137,7 @@
   "type": "linear",
   "image": "assets/stills/location-2/13.png",
   "gif": null,
-  "text": "Although it didn't make sense, you knew that there was more to this container. A wind flowed out of it and you pushed against it to walk inside.",
+  "text": "Although it didn't make sense, you knew that there was more to this container. A gust flowed out of it and you pushed against it to enter.",
   "continueLabel": "Continue",
   "next": "ending-2"
 },
@@ -153,7 +153,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/15.png",
       "gif": null,
-      "text": "Continuing forward you saw the path was disrupted by a tilted container. You ccould make this jump easily but you still worried about falling. The idea of being so close to your goal forceed you forward.",
+      "text": "Continuing forward you saw the path was disrupted by a tilted container. You could make this jump easily but you still worried about falling. The idea of being so close to your goal forced you forward.",
       "continueLabel": "Continue",
       "next": "16"
     },
@@ -161,7 +161,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/16.png",
       "gif": null,
-      "text": "You approached the open container but before you reached the entrance you questioned was this the right path. After a moment of doubt an overwhelming feeling of reassurance hit you and you continue.",
+      "text": "You approached the open container but before you reached the entrance you questioned if this was the right path. After a moment of doubt an overwhelming feeling of reassurance hit you and you continued.",
       "continueLabel": "Continue",
       "next": "13"
     },
@@ -169,7 +169,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/17.png",
       "gif": null,
-      "text": "As you turned right an echoing sound of wind bellowed out. Although this scared you, you continued forward.",
+      "text": "As you turned right an echoing sound of wind bellowed out. Although this scared you, you ventured forward.",
       "continueLabel": "Continue",
       "next": "18"
     },
@@ -177,7 +177,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/18.png",
       "gif": null,
-      "text": "You turned the corner and the wind hit you. The containers had made an unintentional windtunnel. Each step was heavy but you pushed forward anyway.",
+      "text": "You turned the corner and the wind hit you. The containers had created a windtunnel. Each step was pushed against by the wind but you forced yourself forward anyway.",
       "continueLabel": "Continue",
       "next": "19"
     },
@@ -204,7 +204,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/20.png",
       "gif": null,
-      "text": "The confidence you felt slowly drained out of you with every step down this cluttered path. Despite this you pushed forward.",
+      "text": "The confidence you felt slowly drained out of you with every step down this cluttered path. Despite this you carried on.",
       "continueLabel": "Continue",
       "next": "21"
     },
@@ -212,7 +212,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/21.png",
       "gif": null,
-      "text": "Pushing through the clutter was worth it as you turned left and saw a seemingly stable and secure path with nothing but a slight breeze.",
+      "text": "Pushing through the clutter was worth it as you turned left you saw a seemingly stable and secure path with nothing but a subtle breeze.",
       "continueLabel": "Continue",
       "next": "22"
     },
@@ -220,7 +220,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/22.png",
       "gif": null,
-      "text": "This path was long but felt like the calm before the storm of a more anxiety filled journey to come. You slowly pushed forward savoring the calm as long as you could.",
+      "text": "This path was long and uncertain but you felt calm. You slowly pushed forward savoring the calm as long as you could.",
       "continueLabel": "Continue",
       "next": "23"
     },
@@ -228,7 +228,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/23.png",
       "gif": null,
-      "text": "You reached a large opening. Being here felt both secure and overwhelming. In this opening you saw only one path forward so you took it.",
+      "text": "You reached a large opening. Being here felt both secure and overwhelming. In this opening you saw only one path forward so you explored it.",
       "continueLabel": "Continue",
       "next": "24"
     },
@@ -236,7 +236,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/24.png",
       "gif": null,
-      "text": "As you pushed forward you saw a shifted container and are not sure if you could get past it but you approached anyway it to see.",
+      "text": "As you pushed forward you saw a shifted container. Not sure whether it was passable you moved forward to investigate.",
       "continueLabel": "Continue",
       "next": "25"
     },
@@ -244,7 +244,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/25.png",
       "gif": null,
-      "text": "The gap was wide enough to side step through so you tilted your body and pushed forward into what felt like what might be a dead end.",
+      "text": "The gap widened as you approached and was large enough to walk through so you pushed forward into what felt like what could be a dead end.",
       "continueLabel": "Continue",
       "next": "26"
     },
@@ -252,7 +252,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/26.png",
       "gif": null,
-      "text": "Lucky for you as you squeezed through the gap there was a ladder which leads to what you could barely make out as an open container. The only one you'd seen. You felt that this is where you were meant to go.",
+      "text": "As you squeezed through the gap a ladder confronted you. It seemed to lead to what you could barely make out as an open container, the only one you'd seen. You felt that this is where you were meant to go.",
       "continueLabel": "Continue",
       "next": "13"
     },
@@ -279,13 +279,13 @@
       "choices": [
         {
           "side": "left",
-          "text": "Once in the opening you saw two paths in front of you. A small gap between containers or a ladder took you on top of them. You felt being high up would show the path you needed to take.",
+          "text": "Once in the opening you saw two paths in front of you. A small gap between containers or a ladder which took you on top of them. You felt being high up would show the path you needed to take.",
           "label": "Continue this way",
           "next": "30"
         },
         {
           "side": "right",
-          "text": "Once in the opening you saw two paths in front of you. A small gap between containers or a ladder took you on top of them. You felt the gap was made with purpose so you squeezed through.",
+          "text": "Once in the opening you saw two paths in front of you. A small gap between containers or a ladder which took you on top of them. You felt the gap was made with purpose so you squeezed through.",
           "label": "Continue this way",
           "next": "32"
         }
@@ -295,7 +295,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/30.png",
       "gif": null,
-      "text": "You climbed the ladder and reached a seemingly simple path ahead. The path led to an open container, the only one you'd seen. You felt like that is where you need to go.",
+      "text": "You climbed the ladder and reached a seemingly simple path ahead. The path led to an open container, the only one you'd seen. You felt like that is where you needed to go.",
       "continueLabel": "Continue",
       "next": "31"
     },
@@ -303,7 +303,7 @@
       "type": "linear",
       "image": "assets/stills/location-2/31.png",
       "gif": null,
-      "text": "As you walked forward you looked around confident that your journey is nearly done but as you did one of your steps causes the container to buckle. Although just making you stumble, all confidence in your security left your body. You slowly continued forward.",
+      "text": "As you walked forward you looked around confident that your journey is nearly done but as you did a step caused the container to shift. Although just making you stumble, all confidence in your security left your body. You cautiously continued forward.",
       "continueLabel": "Continue",
       "next": "15"
     },
