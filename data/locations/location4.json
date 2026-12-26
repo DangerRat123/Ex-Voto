@@ -8,7 +8,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/01.png",
       "gif": null,
-      "text": "You began your journey at the entrance of some type of fortification. The sky was filled with a redish brown glow and smoke from a not to distant fire. You ventured forward.",
+      "text": "You began your journey at the entrance of some type of fortification. The sky was filled with a redish brown glow and smoke from a not too distant fire. You ventured forward.",
       "continueLabel": "Continue",
       "next": "2"
     },
@@ -35,7 +35,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/03.png",
       "gif": null,
-      "text": "As you turned the corner nothing of your next steps were revealed. Just a bending path of wood and debris stood in front of you. You wondered how you could feel lost before the journey had even really begun. Despite this you pushed forward.",
+      "text": "As you turned the corner nothing of your next steps were revealed. Just a bending path of wood and debris stood in front of you. You wondered how you could feel lost before the journey had even  begun. Despite this you pushed forward.",
       "continueLabel": "Continue",
       "next": "5"
     },
@@ -110,7 +110,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/11.png",
       "gif": null,
-      "text": "You approached an opening filled with tires, barrels and crates. It seemed to have endless possiblities of where to go. You pushed forward hopeing to find some hint of direction.",
+      "text": "You approached an opening filled with tires, barrels and crates. There were seemingly endless possiblities of where to go. You pushed forward hopeing to find some hint of direction.",
       "continueLabel": "Continue",
       "next": "12"
     },
@@ -169,7 +169,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/17.png",
       "gif": null,
-      "text": "You approached another corner and as you did the smoke felt thicker. You had doubts for you safety but regarless you contiued forward.",
+      "text": "You approached another corner and as you did the smoke felt thicker. You had doubts for your safety but regarless you contiued forward.",
       "continueLabel": "Continue",
       "next": "18"
     },
@@ -231,7 +231,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/22.png",
       "gif": null,
-      "text": "The path was twisted and tighter than the rest. You squeezed through with hesitation and doubt flowing within you.",
+      "text": "The path was twisted and tighter than the rest. You squeezed through with discomfort flowing within you.",
       "continueLabel": "Continue",
       "next": "23"
     },
@@ -239,7 +239,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/23.png",
       "gif": null,
-      "text": "As you squeezed through the tight path became a large opening which gave you time to breath as the smoke was thinner here.",
+      "text": "As you squeezed through the tight path it transformed into a large opening which gave you time to breath as the smoke was thinner here.",
       "continueLabel": "Continue",
       "next": "24"
     },
@@ -255,7 +255,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/25.png",
       "gif": null,
-      "text": "As you pushed forward the long path became a sharp corner. A corner you had no option but to take. Although your decisions restricted a confidence in taking this path filled you.",
+      "text": "As you pushed forward the long path became a sharp corner. A corner you had no option but to take. Although your options were limited, a confidence compelled you to continue.",
       "continueLabel": "Continue",
       "next": "26"
     },
@@ -279,7 +279,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/28.png",
       "gif": null,
-      "text": "As you pushed forward the path ahead seemed collapsed. You felt you had to commit to your decision so you pushed forward anyway but with wariness in ever step.",
+      "text": "As you pushed forward the path ahead seemed partially collapsed. You felt you had to commit to your decision so you pushed forward anyway but with wariness in ever step.",
       "continueLabel": "Continue",
       "next": "29"
     },
@@ -287,7 +287,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/29.png",
       "gif": null,
-      "text": "Although decayed the path actually seemed navigable. You shuffled forward carefully as not to cause further collapse.",
+      "text": "Although decayed the path actually seemed navigable. You shuffled forward carefully as not to cause further damage.",
       "continueLabel": "Continue",
       "next": "30"
     },
@@ -295,7 +295,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/30.png",
       "gif": null,
-      "text": "The thinner the path seemed to get the thicker the smoke and the tighter your chest. It was yet to be unbarable so you felt confident your journey could continue and you reach you goal.",
+      "text": "The thinner the path seemed to get the thicker the smoke and the tighter your chest. It was yet to be unbarable so you felt confident your journey could continue and you could reach your goal.",
       "continueLabel": "Continue",
       "next": "31"
     },
@@ -311,7 +311,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/32.png",
       "gif": null,
-      "text": "The corner turned into another but with this one came a choice ahead of you. You pushed forward unsure of which turn you would make.",
+      "text": "The corner turned into another and with this came a choice ahead of you. You pushed forward unsure of which turn you would make.",
       "continueLabel": "Continue",
       "next": "33"
     },
@@ -322,13 +322,13 @@
       "choices": [
         {
           "side": "left",
-          "text": "This choice was between design and instinct. Left was a small gap you could squeeze through and felt the desire to do so. Forward was the direction this path was intended to take you. You chose left.",
+          "text": "This choice was between design and instinct. Left was a small gap you could squeeze through. Forward was the direction this path was intended to take you. You chose left.",
           "label": "Continue this way",
           "next": "26"
         },
         {
           "side": "right",
-          "text": "This choice was between design and instinct. Left was a small gap you could squeeze through and felt the desire to do so. Forward was the direction this path was intended to take you. You chose forward.",
+          "text": "This choice was between design and instinct. Left was a small gap you could squeeze through. Forward was the direction this path was intended to take you. You chose forward.",
           "label": "Continue this way",
           "next": "34"
         }
@@ -338,7 +338,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/34.png",
       "gif": null,
-      "text": "Thankfully the path widened and you continued forward. The smoke lessened and you felt a confidence you had nearly completed your journey and therefore swiftly pushed forward.",
+      "text": "Thankfully the path widened and you continued forward. The smoke lessened and you felt an assurance you had nearly completed your journey and therefore swiftly pushed on.",
       "continueLabel": "Continue",
       "next": "35"
     },
@@ -346,7 +346,7 @@
       "type": "linear",
       "image": "assets/stills/location-4/35.png",
       "gif": null,
-      "text": "Another choice seemed to confront you but as a gust of wind flowed from the right you felt that was a sign in where you were to go.",
+      "text": "Another choice seemed to confront you but as a gust of wind flowed from the right, you felt that was a sign in where you needed to go.",
       "continueLabel": "Continue",
       "next": "15"
     },
