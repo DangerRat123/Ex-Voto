@@ -8,7 +8,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/01.png",
       "gif": null,
-      "text": "You began your journey at the broken gates of a fort in some distant misty and cold mountains. You stepped inside to begin your journey.",
+      "text": "You began your journey at the broken gates of a fort in a secluded misty and cold mountain. You entered the gate to begin your journey.",
       "continueLabel": "Continue",
       "next": "2"
     },
@@ -43,7 +43,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/04.png",
       "gif": null,
-      "text": "You approached the doorway and felt a cold breeze. This didn't deter you so you continued forward.",
+      "text": "You approached the doorway and felt a cold, subtle breeze. This didn't deter you from your goal so you pushed on.",
       "continueLabel": "Continue",
       "next": "6"
     },
@@ -51,7 +51,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/05.png",
       "gif": null,
-      "text": "You approached the doorway and heard a whistling breeze pass through. This peaked your curiosity and you continue forward.",
+      "text": "You approached the doorway and heard an unatural whistling breeze pass through. This peaked your curiosity and you continue forward.",
       "continueLabel": "Continue",
       "next": "27"
     },
@@ -59,7 +59,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/06.png",
       "gif": null,
-      "text": "The doorway led directly into a dark mountain path. With the air damp and the rocks wet you continued forward.",
+      "text": "The doorway led directly into a dark and damp mountain path. Surrounded by thick air and wet rock you were uncomfortable but not detered.",
       "continueLabel": "Continue",
       "next": "7"
     },
@@ -67,7 +67,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/07.png",
       "gif": null,
-      "text": "Once you turned the corner of the rocky path you were comforted by the sight of another man-made doorway. You confidently entered.",
+      "text": "Once you turned the corner of the rocky path you were comforted by the sight of another fortification. You eagerly pushed towards it.",
       "continueLabel": "Continue",
       "next": "8"
     },
@@ -75,7 +75,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/08.png",
       "gif": null,
-      "text": "After entering the door you see more structures but this time not something you can pass through. You hugged this wall as you continued forward.",
+      "text": "After passing through you see more structures but this time no doorway in sight. You hugged this wall as it felt more certain than the rock faces.",
       "continueLabel": "Continue",
       "next": "9"
     },
@@ -94,13 +94,13 @@
       "choices": [
         {
           "side": "left",
-          "text": "This path led you to a split in the path. The path to the left felt correct so you continued this way.",
+          "text": "This path led you to a split in the path. Neither path was distinct so you haphazardly chose left.",
           "label": "Continue this way",
           "next": "17"
         },
         {
           "side": "right",
-          "text": "This path led you to a split in the path. The path to the right felt correct so you continued this way.",
+          "text": "This path led you to a split in the path. Neither path was distinct so you haphazardly chose right.",
           "label": "Continue this way",
           "next": "11"
         }
@@ -110,7 +110,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/11.png",
       "gif": null,
-      "text": "As you moved further to the right you saw the distant image of yet another man-made gateway. You approach hoping it leads your goal.",
+      "text": "As you moved further to the right you saw the distant image of yet another man-made gateway. You approach hoping it led to a conclusion in you journey.",
       "continueLabel": "Continue",
       "next": "12"
     },
@@ -118,7 +118,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/12.png",
       "gif": null,
-      "text": "With the sun peaking over the mountain and lighting up the gate you felt as if you were being pointed in the direction you needed to go. You continued forward.",
+      "text": "With the sun peaking over the mountain and lighting up the gate you felt as if you were being pointed in the direction you needed to go.",
       "continueLabel": "Continue",
       "next": "13"
     },
@@ -126,7 +126,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/13.png",
       "gif": null,
-      "text": "The sunlit stone made you lose all discomfort the wet damp rock made you feel. There was comfort in where you were in your journey. You enter the arch.",
+      "text": "The sunlit stone made you lose all discomfort the wet damp rock had made you feel. There was comfort in where you were and with this comfort you enter the arch.",
       "continueLabel": "Continue",
       "next": "14"
     },
@@ -134,7 +134,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/14.png",
       "gif": null,
-      "text": "This led to tighter mountain paths but with your newfound comfort you felt strong in continuing your journey.",
+      "text": "This led to tighter mountain paths but despite this you felt strong in continuing your journey.",
       "continueLabel": "Continue",
       "next": "15"
     },
@@ -159,7 +159,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/17.png",
       "gif": null,
-      "text": "As you looked to the left you relised you were on the other side of the wall you saw earlier. Knowing others had been here made you feel safe and you continued forward.",
+      "text": "As you looked to the left you relised you looped around the wall. Knowing this created a confidence in that this path was used by others before. Because of this you pushed forward without hesitation.",
       "continueLabel": "Continue",
       "next": "18"
     },
@@ -167,7 +167,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/18.png",
       "gif": null,
-      "text": "This wall led to more wet rock walls. However this path led to something more open. Something away from the tight passages you were used to.",
+      "text": "This wall led to more dripping rock walls but something more open. Something away from the tight passages you were used to.",
       "continueLabel": "Continue",
       "next": "19"
     },
@@ -175,7 +175,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/19.png",
       "gif": null,
-      "text": "This opening looked as if it led to only one way with yet another wall blocking a potential path. So you continued forward.",
+      "text": "This opening led to somewhere both natural and man-made. Who used this place and what for was lost on you but it still filled you with awe.",
       "continueLabel": "Continue",
       "next": "20"
     },
@@ -186,13 +186,13 @@
       "choices": [
         {
           "side": "left",
-          "text": "You moved forward and relised this wall was not a blockade but another path you could have taken. Although possible to squeeze through you felt the wider, rocky path was the way to go.",
+          "text": "You moved forward and relised this wall was not a blockade but another tight path you could have taken. Although possible to squeeze through you felt the wider, rocky path forward was the way to go.",
           "label": "Continue this way",
           "next": "21"
         },
         {
           "side": "right",
-          "text": "You moved forward and relised this wall was not a blockade but another path to take. With this knowledge you decided to risk the tighter passage over the wider rocky path.",
+          "text": "You moved forward and relised this wall was not a blockade but another tight path to take. With this knowledge you decided to take the tighter passage over the wider rocky path.",
           "label": "Continue this way",
           "next": "22"
         }
@@ -261,7 +261,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/27.png",
       "gif": null,
-      "text": "This led to a mountian path in which the rocks were sparkling with the reflection of sunlight. You continued forward feeling in awe of your surroundings.",
+      "text": "This led to a mountian path in which the rocks were sparkling with the reflection of sunlight. You continued forward feeling stunned of your surroundings.",
       "continueLabel": "Continue",
       "next": "28"
     },
@@ -304,7 +304,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/31.png",
       "gif": null,
-      "text": "This path was the darkest of the entire journey. Although not knowing where this could reach you decided it was important to stick with your gut.",
+      "text": "This path was the darkest of the entire journey. Although not knowing where this could reach you decided it was important to stick with your previous decision.",
       "continueLabel": "Continue",
       "next": "32"
     },
@@ -312,7 +312,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/32.png",
       "gif": null,
-      "text": "The darkness became brightness as gaps in the rocks allowed the sun shine through. Being able to see the path ahead filled you will confidence in continuing forward.",
+      "text": "The darkness became brightness as gaps in the rocks allowed the sun shine through. Being able to see the path ahead filled you with the drive to continue forward.",
       "continueLabel": "Continue",
       "next": "33"
     },
@@ -344,7 +344,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/36.png",
       "gif": null,
-      "text": "Approaching the door you felt an anxious feeling which could have been excitment or fear. Regardless you pushed through archway.",
+      "text": "Approaching the door you felt an anxious feeling which could have been either excitment or fear. Regardless of this you pushed through the archway.",
       "continueLabel": "Continue",
       "next": "37"
     },
@@ -352,7 +352,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/37.png",
       "gif": null,
-      "text": "This path felt direct. There wasn't much to it your anxious feeling continued and you walked forward.",
+      "text": "This path felt direct with nothing much to it. Your anxious feeling continued and you slowly walked forward.",
       "continueLabel": "Continue",
       "next": "38"
     },
@@ -360,7 +360,7 @@
       "type": "linear",
       "image": "assets/stills/location-3/38.png",
       "gif": null,
-      "text": "What seemed straight forward now became an open plateau with no distinct path forward. You did however notice a small gap infront which was you only option so you investigated.",
+      "text": "What seemed straight forward now became an open plateau with no distinct path forward. You did however notice a small gap infront which seemed like the only option so you investigated.",
       "continueLabel": "Continue",
       "next": "35"
     },
